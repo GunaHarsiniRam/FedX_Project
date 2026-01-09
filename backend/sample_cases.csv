@@ -1,0 +1,21 @@
+fedex_account_id,customer_name,amount_due,days_overdue,account_age,previous_recovery_rate,contact_attempts,status
+FX123456,ABC Manufacturing Corp #001,5250.75,45,8,0.75,3,assigned
+FX234567,XYZ Logistics Inc #002,12500.00,120,15,0.85,7,in_progress
+FX345678,Global Shipping Solutions #003,3750.25,30,5,0.60,1,assigned
+FX456789,Metro Transport LLC #004,8900.50,90,12,0.80,5,follow_up
+FX567890,Prime Delivery Services #005,15000.00,180,20,0.90,10,resolved
+FX678901,Swift Express Co #006,2100.75,15,3,0.45,0,assigned
+FX789012,Reliable Freight Systems #007,7500.00,60,10,0.70,4,in_progress
+FX890123,Quick Ship International #008,4200.25,75,6,0.65,6,follow_up
+FX901234,Fast Track Logistics #009,9800.00,150,18,0.88,8,resolved
+FX012345,Express Solutions Group #010,6300.50,40,7,0.72,2,assigned
+FX123457,Dynamic Transport Inc #011,11200.75,100,14,0.82,9,in_progress
+FX234568,Rapid Delivery Corp #012,3900.00,25,4,0.55,1,assigned
+FX345679,Elite Shipping Services #013,8750.25,85,11,0.78,5,follow_up
+FX456780,Premier Logistics LLC #014,13500.00,200,22,0.92,12,resolved
+FX567891,Advanced Transport Co #015,5100.75,50,9,0.68,3,assigned
+FX678902,Superior Freight Inc #016,7200.00,70,13,0.84,6,in_progress
+FX789013,Quality Express Services #017,4800.25,35,6,0.62,2,assigned
+FX890124,Professional Logistics #018,10500.00,110,16,0.86,8,follow_up
+FX901235,Efficient Transport Group #019,6800.50,55,8,0.74,4,in_progress
+FX012346,Strategic Shipping Solutions #020,9200.75,95,12,0.80,7,resolved
